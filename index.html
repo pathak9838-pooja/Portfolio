@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;700;800;900&family=Roboto:wght@500&display=swap" 
+    rel="stylesheet">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo"><h3>Portfolio</h3></div>
+           <ul id="sidemenu">
+                <li><a href="#header" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#services">Services</a></li>
+                
+                <li><a href="#project">Projects</a></li>
+               
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <section>
+            <div class="header-text">
+                <h1>Hi! there<br>It's me, Pooja <br>I'm <span class="multiple-text">Pooja Pathak</span></h1>
+                <p>passionate about creating and designing websites with great user experiences and many more...</p>
+                <div class="home-sci">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div class="btn-groups">
+              <a href="about">More about me</a>
+            </div>
+            </div>
+            <div class="header-right">
+            <div class="col2">
+                <div class="content">
+                <img src="pooja.jpg.jpg">
+            </div>
+        </div>
+        </section>
+        </div>
+            
+
+<!-------------------------about----------------------->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="pooja.jpg.jpg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About<Span>Me</Span></h1>
+                <p>Hello there! <br>I'm Pooja Pathak, and I'm thrilled to welcome you to my corner of the web.
+                     I am currently pursuing my Bachelor of Technology in Information Technology at Kanpur Institute of Technology 
+                      With a keen interest in technology and a passion for software development and good knowledge of Java,HTML,CSS,JAVASCRIPT,REACT and SQL.Strong Understanding of Data Structures,OOPS and Rest APIS.</p>
+
+                     <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                     </div>
+                     <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Programing Language:</span><br>JAVA,C,PYTHON</li>
+                            <li><span>Database:</span><br>MYSQL, DBMS</li>
+                            <li><span>Web Tools:</span><br>HTML,CSS,Javascript,Bootstrap5,React</li>
+
+                        </ul>
+                     </div>
+                     <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2018</span><br>High School from<br>Maharishi Vidya Mandir<br>with 81%</li>
+                            <li><span>2020:</span><br>Intermediate School from<br>Maharishi Vidya Mandir<br>with 73%</li>
+                            <li><span>2021-2025:</span><br>Bachelor of Technology from<br>Kanpur Institute of Technology<br>SGPA:8.15<br></li>
+    
+                        </ul>
+                     </div>
+                     <a href="#" class="btn">Read More</a>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- -------------------------certification----------------------> 
+<div id="certifications">
+
+        <div class="container">
+
+            <div class="certificate-list"></div>
+
+             <h1 class="sub-titles">C<span>ertifications</span></h1> <div class="cert">
+                
+                 <div class="Layer">
+                    <h2>Web Development</h2>
+                    <p>Web Development from internshala</p>
+                    <br/>
+                    <br/>
+                 </div>
+                 <img src="web dev.jpg"> 
+                </div>
+                 <div class="certificate"> 
+                 <div class="cert">
+                   <h2>Java</h2>
+                   <p>Great learning</p>
+                        <img src="java.jpg">
+                    </div>
+                 </div>
+                 <div class="certification">
+                    <div class="cert">
+                        <h2>Full Stack Web Development</h2>
+                        <img src="yhills.jpg">
+
+                    </div>
+                 </div>
+                 <div class="certification">
+                    <div class="cert">
+                        <h2>Academic Excellence</h2>
+                        <img src="Academic certificate.jpg">
+
+                    
+                    </div>
+                 </div>
+              
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-------------------------services-----------------------> 
+<div id="services">
+    <div class="container">
+        <h1 class="sub-titles">My<span>Services</span></h1>
+        <div class="service-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+               
+                <h3>Web Development</h3>
+                <p>Web Development refers to learn and building a website.It includes wed design.</p>
+            </div>
+               <div>
+                <i class="fa-brands fa-python"></i>
+                <h2>Python</h2>
+            </div>
+            <div>
+                <i class="fa-brands fa-java"></i>
+                <h2>Core Java</h2>
+            </div>
+            <div>                 
+          <i class="fa-brands fa-html5"></i>
+                <h2>HTML</h2>
+            </div>
+            <div>
+                <i class="fa-brands fa-css3-alt"></i>
+                <h2>CSS</h2>
+            </div>
+            <div>
+                <i class="fa-brands fa-square-js"></i>
+                <h2>JAVASCRIPT</h2>
+            </div>
+             <div>
+                
+   <i class="fa-brands fa-react"></i>
+          <h2>REACT</h2>
+            </div>
+        </div>
+                
+            </div>
+        </div>
+    </div>
+
+<!----------------------project------------------>
+<div id="project">
+    <div class="container">
+        <h1 class="sub-titles">My<span>Projects</span></h1>
+        <div class="project-list">
+            <div class="project">
+                <h2>---->Usability Hub Clone</h2>
+                    <p>  Website using html,css,Javascript</p>
+            <img src="website.png">
+                <!-- <div class="layer"> -->
+                <!-- </div> -->
+               <!-- </div> -->
+                        <div class="project">
+                             <h1>----> Portfolio</h1>
+                                <p>  About me </p>
+                        <img src="portfolio.jpg">
+                            <!-- <div class="layer"> -->
+                            <!-- </div> -->
+                          <!-- </div> -->
+                                <div class="project">
+                                  <h1>----> Spotify Clone</h1>
+                                  <p>  About the Musics</p>
+                                <img src="spotify.jpg">      
+                                </div> 
+                                    
+                                </div>
+                                </div>
+                                </div>
+                            </div>
+                                </div>
+                            <!-- </div> -->
+                            <!-- </div> -->
+
+            
+<!-- ----------------------contact----------------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact<span>Me</span></h1>
+                <p><i class="fa-solid fa-paper-plane"></i>poojapathak9838@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>8318788599</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/jerome.aushlin/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://instagram.com/jerome_luviee?igshid=MzNlNGNkZWQ4Mg=="><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/pooja-pathak-9805a1298"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="images/resume (2).pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+ <!--------------------------footer section-------------------> 
+ <footer class="footer">
+    <div class="footer-text">
+        
+    </div>
+    <div class="footer-iconTop">
+        <a href="#header"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+   </footer>  
+</body>
+</html>
+<!------------------------- Scroll reveal --------------------------->
+<script src="https://unpkg.com/scrollreveal"></script>
+ <!----------------------------typed js ------------------------------->
+<script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
